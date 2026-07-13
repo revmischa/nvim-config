@@ -4,6 +4,8 @@ This is a great setup for neovim for easy navigation and LSP integrations.
 
 It's based on [AstroNvim](https://astronvim.com/) (see: [features](https://docs.astronvim.com/#-features])).
 
+You'll want to use a [Nerd Font](https://www.nerdfonts.com/font-downloads) to get all the icons in your terminal.
+
 ## 🧐 Features
 
 - Lazy loading with `lazy`
